@@ -1,20 +1,20 @@
 {
-  "name": "praisonaiagents",
-  "package": "praisonaiagents",
-  "version": "1.0.0",
-  "title": "مكتبة praisonaiagents — مكتبة praisonaiagents للغة APL للغة APL",
-  "description": "مكتبة praisonaiagents للغة APL. كلمات عربية للغة APL تلف حزمة praisonaiagents.",
-  "entry": "praisonaiagents_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "praisonaiagents"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "praisonaiagents"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-praisonaiagents"
+ "name": "praisonaiagents",
+ "package": "praisonaiagents",
+ "version": "1.0.0",
+ "title": "مكتبة praisonaiagents للغة APL",
+ "description": "مكتبة praisonaiagents للغة APL. كلمات عربية للغة APL تلف حزمة praisonaiagents.",
+ "entry": "praisonaiagents_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "praisonaiagents"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "praisonaiagents"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-praisonaiagents"
 }

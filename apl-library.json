@@ -3,7 +3,7 @@
  "package": "praisonaiagents",
  "version": "1.0.0",
  "title": "مكتبة praisonaiagents للغة APL",
- "description": "مكتبة praisonaiagents للغة APL. كلمات عربية للغة APL تلف حزمة praisonaiagents.",
+ "description": "إطار وكلاء ذكاء اصطناعي يعمل محليًا بأسماء عربية: الإعدادات والذاكرة والأدوات.",
  "entry": "praisonaiagents_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
